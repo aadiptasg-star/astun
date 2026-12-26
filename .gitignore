@@ -1,0 +1,52 @@
+
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.db-*
+*.sqlite*
+chroma_store/
+astun_backups/
+astun_action_log.jsonl
+astun_undo_log.json
+knowledge_base/
+workspace/
+ASTUN_Screenshots/
+*.mp3
+*.wav
+*.pt
+*.onnx
+*.gguf
+*.safetensors
+models/
+*.pem
+*.key
+credentials.json
+secrets.json
+*.log
+build/
+dist/
+.vscode/
+.idea/
+!.env.example
+# Old project copies and archives
+astun-main-code/
+*.zip
+
+# Windows shortcuts
+*.lnk
+
+# Local model weights
+*.bin
+
+# Debug logs
+astun_debug_log.txt
+
+# Unreviewed standalone scripts
+astun_alarm.py
